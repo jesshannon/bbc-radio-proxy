@@ -1,0 +1,18 @@
+{
+  "bbc_6music": {"name": "BBC Radio 6 Music", "pool": "pool_81827798"},
+  "bbc_radio_one": {"name": "BBC Radio 1", "pool": "pool_01505109"},
+  "bbc_radio_one_dance": {"name": "BBC Radio 1 Dance", "pool": "pool_62063831"},
+  "bbc_radio_one_anthems": {"name": "BBC Radio 1 Anthems", "pool": "pool_11351741"},
+  "bbc_1xtra": {"name": "BBC Radio 1Xtra", "pool": "pool_92079267"},
+  "bbc_radio_two": {"name": "BBC Radio 2", "pool": "pool_74208725"},
+  "bbc_radio_three": {"name": "BBC Radio 3", "pool": "pool_23461179"},
+  "bbc_radio_three_unwind": {"name": "BBC Radio 3 Unwind", "pool": "pool_30624046"},
+  "bbc_radio_fourfm": {"name": "BBC Radio 4", "pool": "pool_55057080"},
+  "bbc_radio_four_extra": {"name": "BBC Radio 4 Extra", "pool": "pool_26173715"},
+  "bbc_radio_five_live": {"name": "BBC Radio 5 Live", "pool": "pool_89021708"},
+  "bbc_radio_scotland_fm": {"name": "BBC Radio Scotland", "pool": "pool_43322914"},
+  "bbc_radio_ulster": {"name": "BBC Radio Ulster", "pool": "pool_31244774"},
+  "bbc_radio_foyle": {"name": "BBC Radio Foyle", "pool": "pool_43178797"},
+  "bbc_radio_wales_fm": {"name": "BBC Radio Wales", "pool": "pool_97517794"},
+  "bbc_radio_cymru": {"name": "BBC Radio Cymru", "pool": "pool_24792333"}
+}
