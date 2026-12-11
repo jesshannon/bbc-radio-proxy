@@ -14,5 +14,6 @@
   "bbc_radio_ulster": {"name": "BBC Radio Ulster", "pool": "pool_31244774"},
   "bbc_radio_foyle": {"name": "BBC Radio Foyle", "pool": "pool_43178797"},
   "bbc_radio_wales_fm": {"name": "BBC Radio Wales", "pool": "pool_97517794"},
-  "bbc_radio_cymru": {"name": "BBC Radio Cymru", "pool": "pool_24792333"}
+  "bbc_radio_cymru": {"name": "BBC Radio Cymru", "pool": "pool_24792333"},
+  "bbc_radio_merseyside": {"name": "BBC Radio Merseyside", "pool": "pool_46699767"}
 }
